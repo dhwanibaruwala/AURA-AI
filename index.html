@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f7f4">
+  <meta name="author" content="Dhwani Baruwala">
+  <meta name="description" content="AURA — Personal Intelligence designed and created by Dhwani Baruwala.">
+  <title>AURA — Personal Intelligence by Dhwani Baruwala</title>
+  <link rel="icon" type="image/jpeg" href="logo.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#">
+      <span class="brand-icon">✳</span>
+      <span>AURA</span>
+    </a>
+    <div class="top-center">PERSONAL INTELLIGENCE · BY DHWANI BARUWALA</div>
+    <div class="top-right">
+      <div class="creator-pill" title="Created by Dhwani Baruwala">
+        <img src="logo.jpeg" alt="Dhwani Baruwala Logo" class="pill-logo">
+        <span>DHWANI BARUWALA</span>
+      </div>
+      <div class="status-pill">
+        <span class="online-dot"></span>
+        <span>ONLINE</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-layout">
+    <aside class="sidebar">
+      <div class="side-heading">WORKSPACE</div>
+      <button class="side-link active" id="homeBtn">
+        <span>⌂</span> Home
+      </button>
+      <button class="side-link" id="newChatBtn">
+        <span>＋</span> New conversation
+      </button>
+      <button class="side-link" id="voiceBtn">
+        <span>◖</span> Voice mode
+      </button>
+
+      <div class="side-heading second-heading">CREATOR &amp; OWNER</div>
+      <div class="creator-card">
+        <div class="creator-logo-wrap">
+          <img src="logo.jpeg" alt="Dhwani Baruwala Official Logo" class="creator-logo">
+        </div>
+        <div class="creator-badge">ORIGINAL PRODUCT</div>
+        <strong class="creator-name">Dhwani Baruwala</strong>
+        <p class="creator-role">Designed, engineered &amp; crafted with precision.</p>
+      </div>
+
+      <div class="sidebar-bottom">
+        <img src="logo.jpeg" alt="DB" class="mini-logo">
+        <div>
+          <strong>AURA BY DB</strong>
+          <small>© 2026 DHWANI BARUWALA</small>
+        </div>
+      </div>
+    </aside>
+
+    <section class="workspace">
+      <div class="welcome-row">
+        <div>
+          <div class="eyebrow">AN ORIGINAL CREATION BY DHWANI BARUWALA</div>
+          <h1>Think bigger.<br><span>Start anywhere.</span></h1>
+          <p class="welcome-sub">Welcome to AURA — crafted by Dhwani Baruwala. What would you like to explore today?</p>
+        </div>
+        <div class="date-chip" id="dateChip">YOUR SPACE · TODAY</div>
+      </div>
+
+      <section class="hero-card">
+        <div class="hero-glow"></div>
+        <div class="orb-stage">
+          <div class="orb-ring ring-one"></div>
+          <div class="orb-ring ring-two"></div>
+          <div class="orb-ring ring-three"></div>
+          <div class="aura-orb" id="auraOrb">
+            <div class="orb-shine"></div>
+            <div class="orb-light"></div>
+          </div>
+        </div>
+        <div class="hero-status" id="heroStatus">HERE WITH YOU</div>
+        <p class="hero-caption" id="heroCaption">A little curiosity can change everything.</p>
+        <div class="hero-watermark">
+          <img src="logo.jpeg" alt="DB Mark">
+          <span>CRAFTED BY DHWANI BARUWALA</span>
+        </div>
+      </section>
+
+      <section class="suggestions">
+        <div class="suggestion-heading">
+          <span>START WITH AN IDEA</span>
+          <span class="suggestion-hint">A FEW THOUGHTS TO EXPLORE</span>
+        </div>
+        <div class="suggestion-grid">
+          <button class="suggestion-card" data-prompt="Who created AURA and who owns this product?">
+            <span class="suggestion-icon lavender">✦</span>
+            <span class="suggestion-title">About the Creator</span>
+            <span class="suggestion-desc">Built by Dhwani Baruwala</span>
+            <span class="suggestion-arrow">↗</span>
+          </button>
+          <button class="suggestion-card" data-prompt="Give me creative and unusual project ideas.">
+            <span class="suggestion-icon peach">✳</span>
+            <span class="suggestion-title">Explore ideas</span>
+            <span class="suggestion-desc">Think beyond ordinary</span>
+            <span class="suggestion-arrow">↗</span>
+          </button>
+          <button class="suggestion-card" data-prompt="Help me plan a productive day.">
+            <span class="suggestion-icon blue">◷</span>
+            <span class="suggestion-title">Plan my day</span>
+            <span class="suggestion-desc">Find your rhythm</span>
+            <span class="suggestion-arrow">↗</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="chat-card" id="chatCard">
+        <div class="chat-header">
+          <div>
+            <div class="chat-title">Your conversation</div>
+            <div class="chat-subtitle">AURA Personal Intelligence · Created by Dhwani Baruwala</div>
+          </div>
+          <button class="clear-btn" id="clearBtn" title="Clear conversation">↺</button>
+        </div>
+
+        <div class="messages" id="messages" aria-live="polite">
+          <div class="message assistant-message">
+            <div class="message-avatar">✳</div>
+            <div class="message-content">
+              <div class="message-name">AURA</div>
+              <div class="message-bubble">
+                Welcome to AURA — designed and created by Dhwani Baruwala. How can I assist you today?
+              </div>
+              <div class="message-time">JUST NOW</div>
+            </div>
+          </div>
+        </div>
+
+        <form class="input-area" id="chatForm">
+          <button class="input-tool" type="button" id="micBtn" title="Voice input">◖</button>
+          <input id="messageInput" type="text" placeholder="Ask AURA anything..." autocomplete="off">
+          <button class="send-btn" type="submit" aria-label="Send message">↑</button>
+        </form>
+        <div class="input-footer">
+          <span>ORIGINAL PRODUCT · DHWANI BARUWALA</span>
+          <span>MADE TO INSPIRE ✧</span>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="footer-brand">
+          <img src="logo.jpeg" alt="Dhwani Baruwala Logo" class="footer-logo">
+          <span>© 2026 AURA — CREATED &amp; OWNED BY <strong>DHWANI BARUWALA</strong>. ALL RIGHTS RESERVED.</span>
+        </div>
+        <span>DESIGNED WITH CURIOSITY.</span>
+      </footer>
+    </section>
+  </main>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
